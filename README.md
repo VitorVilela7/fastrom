@@ -36,12 +36,31 @@ for eliminating slowdown from SNES games.
 # Games available
 
 ## Super Castlevania IV
-Patch version 1.1
+Patch version 1.2
 
-FastROM removes most of the slowdown of Super Castlevania IV. Note that
-it's only compatible with the NTSC-US version of the game.
+FastROM removes most of the slowdown of Super Castlevania IV. It's
+compatible with the American version and the Japanese version (Akumajou
+Dracula).
+
+USA version:
+
+CRC32 (original game): **B64FFB12**
+SHA256 (original game): **0EF6F4CCE5A2273FA49FE1CE724E0048A8E39C91DA6B00DBB693FE1BA909177D**
+
+CRC32 (patched game): **CB27BC00**
+SHA256 (patched game): **F98503879801EE499CFFF1FBDA592BCD89666D062BBCB4AA1B7CC404747A671F**
 
 [Download latest patch (BPS)](./../../raw/master/super-castlevania-iv/patch.bps)
+
+Japanese version:
+
+CRC32 (original game): **EDA59A2A**
+SHA256 (original game): **3CB1BB56E18CCEA0EDF6FBE3B52868272AB47BAE3665506A5C055808D282225B**
+
+CRC32 (patched game): **E568D825**
+SHA256 (patched game): **C6E990243CA4EEB184EE2D9B3B2234253CCC2BA52D66D24C072B739D349EBA4B**
+
+[Download latest patch (BPS)](./../../raw/master/super-castlevania-iv/patch-jpn.bps)
 
 You can play the FastROM version with the Uncensored hack.
 

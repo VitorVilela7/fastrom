@@ -6,7 +6,7 @@ lorom
 ; option to include strict testing mode
 !strict ?= 0
 
-; usa or jpn
+; usa, eur or jpn
 !region ?= usa
 
 if !strict == 1

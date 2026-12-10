@@ -52,6 +52,8 @@ SHA256 (patched game): **F98503879801EE499CFFF1FBDA592BCD89666D062BBCB4AA1B7CC40
 
 [Download latest patch (BPS)](./../../raw/master/super-castlevania-iv/patch.bps)
 
+Note: The uncensor hack includes the FastROM patch by default, no further patching necessary.
+
 European version:
 
 CRC32 (original game): **5D40CB37**
